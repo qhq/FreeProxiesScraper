@@ -5,11 +5,9 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
-  - {name: 🇯🇵 日本 034, server: 146.56.112.110, port: 8888, type: vmess, uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707, alterId: 0, cipher: auto, tls: false}
-  - {name: "🇸🇬 新加坡 | SGP #2", server: sg-vm.5577472.xyz, port: 443, type: vmess, uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /vmess-argo, headers: {Host: sg-vm.5577472.xyz}}}
-  - {name: 🇨🇳 台湾_121320001, server: 103.159.206.35, port: 31945, type: vmess, uuid: e2e511b0-7def-4e1b-d238-6cb5391b2e3f, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: 103.159.206.35}}}
-  - {name: 🇨🇳 台湾_121320007, server: 152.32.167.166, port: 19588, type: vmess, uuid: e160d0ba-5b1a-448c-fcfb-35bfc5c2b1b5, alterId: 0, cipher: auto, tls: false}
-  - {name: 🇸🇬 新加坡_121320001, server: 8.222.239.7, port: 30327, type: vmess, uuid: b313e670-bfd4-4b62-d314-0d296e363192, alterId: 0, cipher: auto, tls: false}
+  - {name: "🇯🇵 日本 | JPN #2", server: qlql-a.catcat321.com, port: 20094, type: trojan, password: 086d7ac4-72c9-46e6-bd40-c925715ceb88, sni: us.catxstar.com, skip-cert-verify: true}
+  - {name: 🇭🇰 香港 | HKG 3, server: 47.244.120.197, port: 44867, type: vmess, uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /arki, headers: {Host: 47.244.120.197}}}
+  - {name: 🇨🇳 台湾_121320006, server: 123.58.197.70, port: 443, type: vmess, uuid: 4ca0196c-05e7-45eb-9036-692c201f45fb, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇸🇬 新加坡_121320004, server: 207.148.77.215, port: 2, type: vmess, uuid: 6e2080bc-07b0-4046-8c6a-bb5a18e12f7c, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇸🇬 新加坡_121320008, server: 8.219.240.120, port: 32969, type: vmess, uuid: 95249020-fbb7-4592-efce-6ad3954c3fad, alterId: 0, cipher: auto, tls: false}
   - {name: 🇸🇬 新加坡_121320009, server: 8.219.59.63, port: 12681, type: vmess, uuid: cc58cbdc-c36f-42f4-9254-8f4fc564246b, alterId: 0, cipher: auto, tls: false}
@@ -35,22 +33,23 @@ proxies:
   - {name: 🇭🇰 香港_121320012, server: 47.242.76.125, port: 45631, type: vmess, uuid: f17d1a99-5b3a-43da-e59a-ad55cba85c27, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇰🇷 韩国(油管破解资源君2.0) 10, server: 193.122.121.218, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
   - {name: 🇰🇷 韩国(油管破解资源君2.0) 9, server: 193.122.113.203, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
-  - {name: 🇰🇷 韩国(油管破解资源君2.0) 8, server: 193.122.118.125, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
-  - {name: 🇰🇷 韩国(油管破解资源君2.0) 7, server: 193.122.115.51, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
-  - {name: 🇰🇷 韩国(油管破解资源君2.0) 6, server: 193.122.97.23, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
   - {name: "🇭🇰 [www.v2nodes.com] ss-HK-1624...", server: waic.pro.main.sys-metric-report.com, port: 28014, type: ss, cipher: chacha20-ietf-poly1305, password: abc62f00-95a8-4c2e-a85d-36a2cdc977da}
   - {name: "🇭🇰 [www.v2nodes.com] ss-HK-1621...", server: 209.248.57.105, port: 8388, type: ss, cipher: aes-256-gcm, password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw}
+  - {name: 🇰🇷 韩国(油管破解资源君2.0) 8, server: 193.122.118.125, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
+  - {name: 🇰🇷 韩国(油管破解资源君2.0) 7, server: 193.122.115.51, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
+  - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1624...", server: 47.245.40.193, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
+  - {name: 🇰🇷 韩国(油管破解资源君2.0) 6, server: 193.122.97.23, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
   - {name: 🇰🇷 韩国(油管破解资源君2.0) 5, server: 152.69.230.170, port: 80, type: vmess, uuid: 6aa24ded-5f15-48c7-8cba-3e2a159d6b77, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇰🇷 韩国(油管破解资源君2.0) 4, server: 193.122.119.53, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
-  - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1624...", server: 47.245.40.193, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
   - {name: 🇰🇷 韩国(油管破解资源君2.0) 3, server: 193.122.119.249, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
   - {name: 🇰🇷 韩国(油管破解资源君2.0) 2, server: 121.78.213.3, port: 443, type: trojan, password: ZRYSly2IRuFlgpZCaep3Ey3DDXqTDczO04aeC8F36OjaYSCABnA573wN8xxK9S, sni: httah.freetrade.link, skip-cert-verify: true}
   - {name: 🇰🇷 韩国(油管破解资源君2.0), server: 193.122.111.23, port: 443, type: vmess, uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /baipiaozhenkuaile, headers: {Host: www.jimengsro.cf}}}
-  - {name: "🇯🇵 日本 | JPN #1", server: sclass-c2.catcat321.com, port: 20184, type: trojan, password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957, sni: hk.catxstar.com, skip-cert-verify: true}
-  - {name: 🇨🇳 台湾_121320006, server: 123.58.197.70, port: 443, type: vmess, uuid: 4ca0196c-05e7-45eb-9036-692c201f45fb, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
-  - {name: "🇸🇬 新加坡 | SGP #3", server: 47.129.98.16, port: 8443, type: ss, cipher: chacha20-ietf-poly1305, password: 7e68e32f-8015-4f37-9082-70e8b0b58043}
+  - {name: 🇸🇬 新加坡_121320001, server: 8.222.239.7, port: 30327, type: vmess, uuid: b313e670-bfd4-4b62-d314-0d296e363192, alterId: 0, cipher: auto, tls: false}
+  - {name: "🇰🇷 韩国 | KOR #1", server: 3.35.19.113, port: 8443, type: ss, cipher: chacha20-ietf-poly1305, password: 7e68e32f-8015-4f37-9082-70e8b0b58043}
+  - {name: 🇨🇳 台湾_121320007, server: 152.32.167.166, port: 19588, type: vmess, uuid: e160d0ba-5b1a-448c-fcfb-35bfc5c2b1b5, alterId: 0, cipher: auto, tls: false}
   - {name: 🇸🇬 github.com/freefq - 新加坡OVH 8, server: 139.99.91.95, port: 443, type: vmess, uuid: c0156451-4efb-45e2-84fc-8d315c4650db, alterId: 32, cipher: auto, tls: false}
-  - {name: 🇺🇸 美国_121320005, server: 172.67.207.114, port: 443, type: vmess, uuid: 03fcc618-b93d-6796-6aed-8a38c975d581, alterId: 1, cipher: auto, tls: true, network: ws, ws-opts: {path: linkvws, headers: {Host: ophelia.mom}}}
+  - {name: 🇯🇵 github.com/freefq - 日本东京Linode数据中心 16, server: 172.105.219.18, port: 443, type: vmess, uuid: 927094d3-d678-4763-8591-e240d0bcae87, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /}}
+  - {name: 🇺🇸 美国_121320003, server: e691d61a-f.3nvx.com, port: 443, type: vmess, uuid: 74dd674d-35fa-4f75-8b05-0f276e15c091, alterId: 1, cipher: auto, tls: true, network: ws, ws-opts: {path: /assets, headers: {Host: e691d61a-f.3nvx.com}}}
   - {name: 🇺🇸 美国_121320006, server: 172.67.183.110, port: 443, type: vmess, uuid: 03fcc618-b93d-6796-6aed-8a38c975d581, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: linkvws, headers: {Host: waynn.makeup}}}
   - {name: 🇺🇸 美国_121320009, server: 172.67.142.191, port: 443, type: vmess, uuid: 03fcc618-b93d-6796-6aed-8a38c975d581, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: linkvws, headers: {Host: edeen.makeup}}}
   - {name: 🇺🇸 美国_121320010, server: ophelia.mom, port: 443, type: vmess, uuid: 03fcc618-b93d-6796-6aed-8a38c975d581, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: linkvws, headers: {Host: ophelia.mom}}}
@@ -73,8 +72,10 @@ proxies:
   - {name: 🇺🇸 美国_121320036, server: 64.176.59.68, port: 59350, type: vmess, uuid: 5821ac21-8e3f-4c8b-832d-a55190c944e9, alterId: 0, cipher: auto, tls: false}
   - {name: 🇺🇸 美国_121320037, server: 47.236.22.3, port: 47885, type: vmess, uuid: 2fb7aa37-e195-44f1-f000-5727610d22e3, alterId: 0, cipher: auto, tls: false}
   - {name: 🇺🇸 美国_121320039, server: 158.178.227.16, port: 30839, type: vmess, uuid: 19bf4866-54ce-4fc9-8903-db7e160c5b81, alterId: 0, cipher: auto, tls: false}
-  - {name: 🇲🇾 马来西亚 002, server: 47.250.135.244, port: 10000, type: vmess, uuid: aedc66b8-99d7-4a21-8310-61870e7f870d, alterId: 0, cipher: auto, tls: false}
-  - {name: 🇬🇷 希腊_121320001, server: 185.242.84.49, port: 80, type: vmess, uuid: 9db34944-bc87-43cb-8b57-45cf87b2b006, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /vmess}}
+  - {name: 🇺🇸 美国_121320052, server: 129.146.247.135, port: 42598, type: vmess, uuid: 1773b226-0bdb-43c5-87d8-270d26211dda, alterId: 0, cipher: auto, tls: false}
+  - {name: 🇰🇿 哈萨克斯坦_121320002, server: kz1-vmess.sshmax.xyz, port: 80, type: vmess, uuid: 0a6ae6c5-e1f8-411c-8f11-cfa5433c58e2, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /vmess, headers: {Host: kz1-vmess.sshmax.xyz}}}
+  - {name: 🇩🇪 德国_121320001, server: 157.230.28.129, port: 14542, type: vmess, uuid: 9997530c-7841-4746-ac88-935039f0a3ac, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
+  - {name: 🇩🇪 德国_121320004, server: v2.vipstore.cfd, port: 14542, type: vmess, uuid: 9997530c-7841-4746-ac88-935039f0a3ac, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: v2.vipstore.cfd}}}
   - {name: 🇩🇪 德国_121320005, server: 116.203.60.6, port: 18180, type: vmess, uuid: b1cfd141-4f0d-40b4-b169-ed332a4a92b9, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇩🇪 德国_121320007, server: 217.160.45.31, port: 8880, type: vmess, uuid: 4e186678-fcca-4325-e4bc-b2916bdf6708, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇩🇪 德国_121320011, server: 43.131.62.103, port: 666, type: vmess, uuid: 11c9f30c-c9a4-4e61-a34c-4dd31d050b3f, alterId: 0, cipher: auto, tls: false}
@@ -96,7 +97,6 @@ proxies:
   - {name: 未知_121320008, server: ginson.efnten.top, port: 443, type: vmess, uuid: 673ba378-840f-4928-81f2-203148d07350, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /673ba378-840f-4928-81f2-203148d07350, headers: {Host: cowochtmtrkers.turbo021.link}}}
   - {name: 未知_121320009, server: 104.21.4.29, port: 443, type: vmess, uuid: 03fcc618-b93d-6796-6aed-8a38c975d581, alterId: 1, cipher: auto, tls: true, network: ws, ws-opts: {path: linkvws, headers: {Host: oliv.beauty}}}
   - {name: 未知_121320010, server: rlhrwtqusd.site, port: 443, type: vmess, uuid: 4fa35ea4-668e-4d7b-9bbc-b83681060617, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /kwhmvws, headers: {Host: rlhrwtqusd.site}}}
-  - {name: 未知_121320011, server: v2ray.ibgfw.top, port: 2053, type: vmess, uuid: 0f1b29b8-0f0f-431a-b6d1-035803a95c32, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /vVNUJOgb/, headers: {Host: v2ray.ibgfw.top}}}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -112,11 +112,9 @@ proxy-groups:
   - name: 🤘 手动选择
     type: select
     proxies:
-      - 🇯🇵 日本 034
-      - "🇸🇬 新加坡 | SGP #2"
-      - 🇨🇳 台湾_121320001
-      - 🇨🇳 台湾_121320007
-      - 🇸🇬 新加坡_121320001
+      - "🇯🇵 日本 | JPN #2"
+      - 🇭🇰 香港 | HKG 3
+      - 🇨🇳 台湾_121320006
       - 🇸🇬 新加坡_121320004
       - 🇸🇬 新加坡_121320008
       - 🇸🇬 新加坡_121320009
@@ -142,22 +140,23 @@ proxy-groups:
       - 🇭🇰 香港_121320012
       - 🇰🇷 韩国(油管破解资源君2.0) 10
       - 🇰🇷 韩国(油管破解资源君2.0) 9
-      - 🇰🇷 韩国(油管破解资源君2.0) 8
-      - 🇰🇷 韩国(油管破解资源君2.0) 7
-      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇭🇰 [www.v2nodes.com] ss-HK-1624...
       - 🇭🇰 [www.v2nodes.com] ss-HK-1621...
+      - 🇰🇷 韩国(油管破解资源君2.0) 8
+      - 🇰🇷 韩国(油管破解资源君2.0) 7
+      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
+      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇰🇷 韩国(油管破解资源君2.0) 5
       - 🇰🇷 韩国(油管破解资源君2.0) 4
-      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
       - 🇰🇷 韩国(油管破解资源君2.0) 3
       - 🇰🇷 韩国(油管破解资源君2.0) 2
       - 🇰🇷 韩国(油管破解资源君2.0)
-      - "🇯🇵 日本 | JPN #1"
-      - 🇨🇳 台湾_121320006
-      - "🇸🇬 新加坡 | SGP #3"
+      - 🇸🇬 新加坡_121320001
+      - "🇰🇷 韩国 | KOR #1"
+      - 🇨🇳 台湾_121320007
       - 🇸🇬 github.com/freefq - 新加坡OVH 8
-      - 🇺🇸 美国_121320005
+      - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 16
+      - 🇺🇸 美国_121320003
       - 🇺🇸 美国_121320006
       - 🇺🇸 美国_121320009
       - 🇺🇸 美国_121320010
@@ -180,8 +179,10 @@ proxy-groups:
       - 🇺🇸 美国_121320036
       - 🇺🇸 美国_121320037
       - 🇺🇸 美国_121320039
-      - 🇲🇾 马来西亚 002
-      - 🇬🇷 希腊_121320001
+      - 🇺🇸 美国_121320052
+      - 🇰🇿 哈萨克斯坦_121320002
+      - 🇩🇪 德国_121320001
+      - 🇩🇪 德国_121320004
       - 🇩🇪 德国_121320005
       - 🇩🇪 德国_121320007
       - 🇩🇪 德国_121320011
@@ -203,7 +204,6 @@ proxy-groups:
       - 未知_121320008
       - 未知_121320009
       - 未知_121320010
-      - 未知_121320011
   - name: 🏳️‍🌈 国家选择
     type: select
     proxies:
@@ -254,11 +254,9 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - 🇯🇵 日本 034
-      - "🇸🇬 新加坡 | SGP #2"
-      - 🇨🇳 台湾_121320001
-      - 🇨🇳 台湾_121320007
-      - 🇸🇬 新加坡_121320001
+      - "🇯🇵 日本 | JPN #2"
+      - 🇭🇰 香港 | HKG 3
+      - 🇨🇳 台湾_121320006
       - 🇸🇬 新加坡_121320004
       - 🇸🇬 新加坡_121320008
       - 🇸🇬 新加坡_121320009
@@ -284,22 +282,23 @@ proxy-groups:
       - 🇭🇰 香港_121320012
       - 🇰🇷 韩国(油管破解资源君2.0) 10
       - 🇰🇷 韩国(油管破解资源君2.0) 9
-      - 🇰🇷 韩国(油管破解资源君2.0) 8
-      - 🇰🇷 韩国(油管破解资源君2.0) 7
-      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇭🇰 [www.v2nodes.com] ss-HK-1624...
       - 🇭🇰 [www.v2nodes.com] ss-HK-1621...
+      - 🇰🇷 韩国(油管破解资源君2.0) 8
+      - 🇰🇷 韩国(油管破解资源君2.0) 7
+      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
+      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇰🇷 韩国(油管破解资源君2.0) 5
       - 🇰🇷 韩国(油管破解资源君2.0) 4
-      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
       - 🇰🇷 韩国(油管破解资源君2.0) 3
       - 🇰🇷 韩国(油管破解资源君2.0) 2
       - 🇰🇷 韩国(油管破解资源君2.0)
-      - "🇯🇵 日本 | JPN #1"
-      - 🇨🇳 台湾_121320006
-      - "🇸🇬 新加坡 | SGP #3"
+      - 🇸🇬 新加坡_121320001
+      - "🇰🇷 韩国 | KOR #1"
+      - 🇨🇳 台湾_121320007
       - 🇸🇬 github.com/freefq - 新加坡OVH 8
-      - 🇺🇸 美国_121320005
+      - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 16
+      - 🇺🇸 美国_121320003
       - 🇺🇸 美国_121320006
       - 🇺🇸 美国_121320009
       - 🇺🇸 美国_121320010
@@ -322,8 +321,10 @@ proxy-groups:
       - 🇺🇸 美国_121320036
       - 🇺🇸 美国_121320037
       - 🇺🇸 美国_121320039
-      - 🇲🇾 马来西亚 002
-      - 🇬🇷 希腊_121320001
+      - 🇺🇸 美国_121320052
+      - 🇰🇿 哈萨克斯坦_121320002
+      - 🇩🇪 德国_121320001
+      - 🇩🇪 德国_121320004
       - 🇩🇪 德国_121320005
       - 🇩🇪 德国_121320007
       - 🇩🇪 德国_121320011
@@ -345,18 +346,15 @@ proxy-groups:
       - 未知_121320008
       - 未知_121320009
       - 未知_121320010
-      - 未知_121320011
   - name: ⚡ 故障转移
     type: fallback
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - 🇯🇵 日本 034
-      - "🇸🇬 新加坡 | SGP #2"
-      - 🇨🇳 台湾_121320001
-      - 🇨🇳 台湾_121320007
-      - 🇸🇬 新加坡_121320001
+      - "🇯🇵 日本 | JPN #2"
+      - 🇭🇰 香港 | HKG 3
+      - 🇨🇳 台湾_121320006
       - 🇸🇬 新加坡_121320004
       - 🇸🇬 新加坡_121320008
       - 🇸🇬 新加坡_121320009
@@ -382,22 +380,23 @@ proxy-groups:
       - 🇭🇰 香港_121320012
       - 🇰🇷 韩国(油管破解资源君2.0) 10
       - 🇰🇷 韩国(油管破解资源君2.0) 9
-      - 🇰🇷 韩国(油管破解资源君2.0) 8
-      - 🇰🇷 韩国(油管破解资源君2.0) 7
-      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇭🇰 [www.v2nodes.com] ss-HK-1624...
       - 🇭🇰 [www.v2nodes.com] ss-HK-1621...
+      - 🇰🇷 韩国(油管破解资源君2.0) 8
+      - 🇰🇷 韩国(油管破解资源君2.0) 7
+      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
+      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇰🇷 韩国(油管破解资源君2.0) 5
       - 🇰🇷 韩国(油管破解资源君2.0) 4
-      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
       - 🇰🇷 韩国(油管破解资源君2.0) 3
       - 🇰🇷 韩国(油管破解资源君2.0) 2
       - 🇰🇷 韩国(油管破解资源君2.0)
-      - "🇯🇵 日本 | JPN #1"
-      - 🇨🇳 台湾_121320006
-      - "🇸🇬 新加坡 | SGP #3"
+      - 🇸🇬 新加坡_121320001
+      - "🇰🇷 韩国 | KOR #1"
+      - 🇨🇳 台湾_121320007
       - 🇸🇬 github.com/freefq - 新加坡OVH 8
-      - 🇺🇸 美国_121320005
+      - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 16
+      - 🇺🇸 美国_121320003
       - 🇺🇸 美国_121320006
       - 🇺🇸 美国_121320009
       - 🇺🇸 美国_121320010
@@ -420,8 +419,10 @@ proxy-groups:
       - 🇺🇸 美国_121320036
       - 🇺🇸 美国_121320037
       - 🇺🇸 美国_121320039
-      - 🇲🇾 马来西亚 002
-      - 🇬🇷 希腊_121320001
+      - 🇺🇸 美国_121320052
+      - 🇰🇿 哈萨克斯坦_121320002
+      - 🇩🇪 德国_121320001
+      - 🇩🇪 德国_121320004
       - 🇩🇪 德国_121320005
       - 🇩🇪 德国_121320007
       - 🇩🇪 德国_121320011
@@ -443,14 +444,13 @@ proxy-groups:
       - 未知_121320008
       - 未知_121320009
       - 未知_121320010
-      - 未知_121320011
   - name: 🌎 北美地区
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - 🇺🇸 美国_121320005
+      - 🇺🇸 美国_121320003
       - 🇺🇸 美国_121320006
       - 🇺🇸 美国_121320009
       - 🇺🇸 美国_121320010
@@ -473,17 +473,16 @@ proxy-groups:
       - 🇺🇸 美国_121320036
       - 🇺🇸 美国_121320037
       - 🇺🇸 美国_121320039
+      - 🇺🇸 美国_121320052
   - name: 🌏 东亚地区
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - 🇯🇵 日本 034
-      - "🇸🇬 新加坡 | SGP #2"
-      - 🇨🇳 台湾_121320001
-      - 🇨🇳 台湾_121320007
-      - 🇸🇬 新加坡_121320001
+      - "🇯🇵 日本 | JPN #2"
+      - 🇭🇰 香港 | HKG 3
+      - 🇨🇳 台湾_121320006
       - 🇸🇬 新加坡_121320004
       - 🇸🇬 新加坡_121320008
       - 🇸🇬 新加坡_121320009
@@ -509,29 +508,31 @@ proxy-groups:
       - 🇭🇰 香港_121320012
       - 🇰🇷 韩国(油管破解资源君2.0) 10
       - 🇰🇷 韩国(油管破解资源君2.0) 9
-      - 🇰🇷 韩国(油管破解资源君2.0) 8
-      - 🇰🇷 韩国(油管破解资源君2.0) 7
-      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇭🇰 [www.v2nodes.com] ss-HK-1624...
       - 🇭🇰 [www.v2nodes.com] ss-HK-1621...
+      - 🇰🇷 韩国(油管破解资源君2.0) 8
+      - 🇰🇷 韩国(油管破解资源君2.0) 7
+      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
+      - 🇰🇷 韩国(油管破解资源君2.0) 6
       - 🇰🇷 韩国(油管破解资源君2.0) 5
       - 🇰🇷 韩国(油管破解资源君2.0) 4
-      - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
       - 🇰🇷 韩国(油管破解资源君2.0) 3
       - 🇰🇷 韩国(油管破解资源君2.0) 2
       - 🇰🇷 韩国(油管破解资源君2.0)
-      - "🇯🇵 日本 | JPN #1"
-      - 🇨🇳 台湾_121320006
-      - "🇸🇬 新加坡 | SGP #3"
+      - 🇸🇬 新加坡_121320001
+      - "🇰🇷 韩国 | KOR #1"
+      - 🇨🇳 台湾_121320007
       - 🇸🇬 github.com/freefq - 新加坡OVH 8
+      - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 16
   - name: 🌍 其它地区
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - 🇲🇾 马来西亚 002
-      - 🇬🇷 希腊_121320001
+      - 🇰🇿 哈萨克斯坦_121320002
+      - 🇩🇪 德国_121320001
+      - 🇩🇪 德国_121320004
       - 🇩🇪 德国_121320005
       - 🇩🇪 德国_121320007
       - 🇩🇪 德国_121320011
@@ -553,14 +554,13 @@ proxy-groups:
       - 未知_121320008
       - 未知_121320009
       - 未知_121320010
-      - 未知_121320011
   - name: 美国
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - 🇺🇸 美国_121320005
+      - 🇺🇸 美国_121320003
       - 🇺🇸 美国_121320006
       - 🇺🇸 美国_121320009
       - 🇺🇸 美国_121320010
@@ -583,12 +583,14 @@ proxy-groups:
       - 🇺🇸 美国_121320036
       - 🇺🇸 美国_121320037
       - 🇺🇸 美国_121320039
+      - 🇺🇸 美国_121320052
   - name: 香港
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
+      - 🇭🇰 香港 | HKG 3
       - 🇭🇰 香港_121320001
       - 🇭🇰 香港_121320008
       - 🇭🇰 香港_121320012
@@ -600,14 +602,12 @@ proxy-groups:
     interval: 300
     tolerance: 100
     proxies:
-      - "🇸🇬 新加坡 | SGP #2"
-      - 🇸🇬 新加坡_121320001
       - 🇸🇬 新加坡_121320004
       - 🇸🇬 新加坡_121320008
       - 🇸🇬 新加坡_121320009
       - 🇸🇬 新加坡_121320037
       - 🇸🇬 新加坡_121320090
-      - "🇸🇬 新加坡 | SGP #3"
+      - 🇸🇬 新加坡_121320001
       - 🇸🇬 github.com/freefq - 新加坡OVH 8
   - name: 日本
     type: url-test
@@ -615,7 +615,7 @@ proxy-groups:
     interval: 300
     tolerance: 100
     proxies:
-      - 🇯🇵 日本 034
+      - "🇯🇵 日本 | JPN #2"
       - 🇯🇵 日本_121320001
       - 🇯🇵 日本_121320007
       - 🇯🇵 日本_121320009
@@ -631,16 +631,15 @@ proxy-groups:
       - 🇯🇵 日本_121320051
       - 🇯🇵 日本_121320054
       - 🇯🇵 [www.v2nodes.com] ss-JP-1624...
-      - "🇯🇵 日本 | JPN #1"
+      - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 16
   - name: 台湾
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - 🇨🇳 台湾_121320001
-      - 🇨🇳 台湾_121320007
       - 🇨🇳 台湾_121320006
+      - 🇨🇳 台湾_121320007
   - name: 韩国
     type: url-test
     url: https://www.google.com/generate_204
@@ -658,6 +657,7 @@ proxy-groups:
       - 🇰🇷 韩国(油管破解资源君2.0) 3
       - 🇰🇷 韩国(油管破解资源君2.0) 2
       - 🇰🇷 韩国(油管破解资源君2.0)
+      - "🇰🇷 韩国 | KOR #1"
 rules:
  - DOMAIN,asusrouter.com,DIRECT
  - DOMAIN,instant.arubanetworks.com,DIRECT
