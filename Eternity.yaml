@@ -5,8 +5,8 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
+  - {name: 🇰🇷 韩国 016, server: 132.145.80.230, port: 80, type: vmess, uuid: 5155860e-d07d-46c3-9128-3afbd84626c7, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /cctv13.m3u8, headers: {Host: kr02.a0a.xyz}}}
   - {name: 🇯🇵 github.com/freefq - 日本东京Linode数据中心 1, server: v6.583181.xyz, port: 80, type: vmess, uuid: 561d9533-e20a-4ff0-83d4-80d0cc588dfb, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: v6.583181.xyz}}}
-  - {name: 🇨🇳 台湾_121320001, server: 103.159.206.35, port: 31945, type: vmess, uuid: e2e511b0-7def-4e1b-d238-6cb5391b2e3f, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: 103.159.206.35}}}
   - {name: 🇨🇳 台湾_121320002, server: 45.121.48.196, port: 10001, type: vmess, uuid: 0ed35629-919a-4891-ba0f-13cd198f863b, alterId: 0, cipher: auto, tls: false}
   - {name: 🇨🇳 台湾_121320006, server: 123.58.197.70, port: 443, type: vmess, uuid: 4ca0196c-05e7-45eb-9036-692c201f45fb, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇨🇳 台湾_121320007, server: 152.32.167.166, port: 19588, type: vmess, uuid: e160d0ba-5b1a-448c-fcfb-35bfc5c2b1b5, alterId: 0, cipher: auto, tls: false}
@@ -34,7 +34,6 @@ proxies:
   - {name: 🇭🇰 香港_121320001, server: 115.126.50.111, port: 16399, type: vmess, uuid: 0a824660-8b17-4665-d2b4-a86c7f15d32a, alterId: 0, cipher: auto, tls: false}
   - {name: 🇭🇰 香港_121320008, server: 91.149.236.70, port: 59638, type: vmess, uuid: 9fcec31d-40aa-4f98-8c47-0296084fe3ff, alterId: 0, cipher: auto, tls: false}
   - {name: 🇭🇰 香港_121320012, server: 47.242.76.125, port: 45631, type: vmess, uuid: f17d1a99-5b3a-43da-e59a-ad55cba85c27, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
-  - {name: "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1", server: 47.242.116.137, port: 10612, type: ss, cipher: aes-256-gcm, password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=}
   - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625...", server: 8.211.174.60, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
   - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625... #1", server: 8.209.245.25, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
   - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625... #2", server: 8.216.16.102, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
@@ -49,8 +48,10 @@ proxies:
   - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625... #11", server: 8.216.6.223, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
   - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625... #12", server: 47.74.17.125, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
   - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625... #13", server: 8.216.9.217, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
+  - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625... #14", server: 8.216.14.94, port: 5555, type: ss, cipher: aes-256-gcm, password: "!<str>"}
+  - {name: "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4", server: 8.216.7.10, port: 6666, type: ss, cipher: aes-256-gcm, password: "!<str>"}
+  - {name: 🇺🇸 美国 253, server: 129.146.143.80, port: 48111, type: vmess, uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177, alterId: 0, cipher: auto, tls: false}
   - {name: 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 4, server: www.darkroom.lol, port: 8080, type: vmess, uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: www.darkroom.lol}}}
-  - {name: 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 9, server: 104.21.82.183, port: 8880, type: vmess, uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server26.beheshtbaneh.com}}}
   - {name: 🇺🇸 github.com/freefq - 美国Fastly全球Anycast节点 13, server: gov.uk, port: 443, type: vmess, uuid: 77848824-93b7-4b89-ffd0-e91afff406ce, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /77848824, headers: {Host: zheshiscp.com}}}
   - {name: 🇺🇸 github.com/freefq - 美国CloudFlare节点 14, server: server32.beheshtbaneh.com, port: 8880, type: vmess, uuid: 044ba8ed-7285-472a-bc14-fb91dc6be4c9, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server32.beheshtbaneh.com}}}
   - {name: 🇨🇦 加拿大_121320003, server: 198.57.27.212, port: 22324, type: vmess, uuid: 04621bae-ab36-11ec-b909-0242ac120002, alterId: 0, cipher: auto, tls: false}
@@ -72,11 +73,10 @@ proxies:
   - {name: 🇺🇸 美国_121320023, server: 172.252.56.69, port: 36450, type: vmess, uuid: 2f5144ae-8fb8-43e1-b6f9-52bb36f124ed, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇺🇸 美国_121320024, server: 172.67.221.114, port: 2083, type: vmess, uuid: 055079b7-84cb-4619-8b46-f21e642232ef, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /@apt_mahdi, headers: {Host: amsb.carfin.tech}}}
   - {name: 🇺🇸 美国_121320027, server: 1a2d514b-37cf-499f-8d08-d017a92ab5bb.asoul-ava.top, port: 443, type: vmess, uuid: 5f726fe3-d82e-4da5-a711-8af0cbb2b682, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /azumase.ren, headers: {Host: 1a2d514b-37cf-499f-8d08-d017a92ab5bb.asoul-ava.top}}}
-  - {name: "🇬🇧 [www.v2nodes.com] ss-GB-1625... #4", server: 149.7.16.66, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: "🇳🇱 [www.v2nodes.com] ss-NL-1451...", server: 82.38.31.178, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ}
-  - {name: "[www.v2nodes.com] ss- #2", server: 51.79.85.185, port: 8118, type: ss, cipher: aes-256-gcm, password: cdBIDV42DCwnfIN}
+  - {name: "🇬🇧 [www.v2nodes.com] ss-GB-1625... #6", server: 38.114.120.191, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 130, server: ban4.feiclouddd.me, port: 443, type: vmess, uuid: 6da431e4-d7b1-4f61-b3e2-f3f8d6f03bb8, alterId: 60, cipher: auto, tls: true, network: ws, ws-opts: {path: /sdafasfsa, headers: {Host: ban4.feiclouddd.me}}}
-  - {name: 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 137, server: cacerts.digicert.com, port: 443, type: vmess, uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: cacerts.digicert.com}}}
+  - {name: 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 135, server: 167.99.192.30, port: 3567, type: ss, cipher: chacha20-ietf-poly1305, password: HGBdOKdcIer5}
+  - {name: 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 136, server: 78.129.253.9, port: 809, type: ss, cipher: chacha20-ietf-poly1305, password: G!yBwPWH3Vao}
   - {name: 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 138, server: 173.245.49.23, port: 8443, type: vmess, uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: 173.245.49.23}}}
   - {name: 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 140, server: rntwo.laoban666.xyz, port: 443, type: vmess, uuid: 114f5786-a8a0-446a-a32f-446893480560, alterId: 10, cipher: auto, tls: true, network: ws, ws-opts: {path: /27353486f3a1d4f/, headers: {Host: rntwo.laoban666.xyz}}}
   - {name: 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 142, server: 34.145.145.76, port: 443, type: vmess, uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /dongtaiwang.com, headers: {Host: 34.145.145.76}}}
@@ -96,6 +96,7 @@ proxies:
   - {name: 🇮🇷 伊朗_121320006, server: 81.12.27.2, port: 58768, type: vmess, uuid: 324d3868-cfef-4bd4-ab44-1776a406635f, alterId: 0, cipher: auto, tls: false}
   - {name: 🇮🇷 伊朗_121320007, server: 158.58.188.21, port: 45061, type: vmess, uuid: 096bb799-6554-4bac-822e-3aa564ea31ff, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇮🇷 伊朗_121320008, server: 79.143.84.117, port: 11541, type: vmess, uuid: 46465bbe-628a-4988-ae3c-0c164237a039, alterId: 0, cipher: auto, tls: false}
+  - {name: 🇷🇺 俄罗斯联邦_121320002, server: 46.29.166.237, port: 47555, type: vmess, uuid: 0c49cd19-2758-4d38-e6a8-11f2d6635860, alterId: 0, cipher: auto, tls: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -111,8 +112,8 @@ proxy-groups:
   - name: 🤘 手动选择
     type: select
     proxies:
+      - 🇰🇷 韩国 016
       - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 1
-      - 🇨🇳 台湾_121320001
       - 🇨🇳 台湾_121320002
       - 🇨🇳 台湾_121320006
       - 🇨🇳 台湾_121320007
@@ -140,7 +141,6 @@ proxy-groups:
       - 🇭🇰 香港_121320001
       - 🇭🇰 香港_121320008
       - 🇭🇰 香港_121320012
-      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 [www.v2nodes.com] ss-JP-1625...
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #1"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #2"
@@ -155,8 +155,10 @@ proxy-groups:
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #11"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #12"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #13"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #14"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4"
+      - 🇺🇸 美国 253
       - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 9
       - 🇺🇸 github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇺🇸 github.com/freefq - 美国CloudFlare节点 14
       - 🇨🇦 加拿大_121320003
@@ -178,11 +180,10 @@ proxy-groups:
       - 🇺🇸 美国_121320023
       - 🇺🇸 美国_121320024
       - 🇺🇸 美国_121320027
-      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #4"
-      - 🇳🇱 [www.v2nodes.com] ss-NL-1451...
-      - "[www.v2nodes.com] ss- #2"
+      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #6"
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 130
-      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 137
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 135
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 136
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 138
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 140
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 142
@@ -202,6 +203,7 @@ proxy-groups:
       - 🇮🇷 伊朗_121320006
       - 🇮🇷 伊朗_121320007
       - 🇮🇷 伊朗_121320008
+      - 🇷🇺 俄罗斯联邦_121320002
   - name: 🏳️‍🌈 国家选择
     type: select
     proxies:
@@ -252,8 +254,8 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
+      - 🇰🇷 韩国 016
       - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 1
-      - 🇨🇳 台湾_121320001
       - 🇨🇳 台湾_121320002
       - 🇨🇳 台湾_121320006
       - 🇨🇳 台湾_121320007
@@ -281,7 +283,6 @@ proxy-groups:
       - 🇭🇰 香港_121320001
       - 🇭🇰 香港_121320008
       - 🇭🇰 香港_121320012
-      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 [www.v2nodes.com] ss-JP-1625...
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #1"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #2"
@@ -296,8 +297,10 @@ proxy-groups:
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #11"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #12"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #13"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #14"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4"
+      - 🇺🇸 美国 253
       - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 9
       - 🇺🇸 github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇺🇸 github.com/freefq - 美国CloudFlare节点 14
       - 🇨🇦 加拿大_121320003
@@ -319,11 +322,10 @@ proxy-groups:
       - 🇺🇸 美国_121320023
       - 🇺🇸 美国_121320024
       - 🇺🇸 美国_121320027
-      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #4"
-      - 🇳🇱 [www.v2nodes.com] ss-NL-1451...
-      - "[www.v2nodes.com] ss- #2"
+      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #6"
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 130
-      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 137
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 135
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 136
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 138
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 140
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 142
@@ -343,14 +345,15 @@ proxy-groups:
       - 🇮🇷 伊朗_121320006
       - 🇮🇷 伊朗_121320007
       - 🇮🇷 伊朗_121320008
+      - 🇷🇺 俄罗斯联邦_121320002
   - name: ⚡ 故障转移
     type: fallback
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
+      - 🇰🇷 韩国 016
       - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 1
-      - 🇨🇳 台湾_121320001
       - 🇨🇳 台湾_121320002
       - 🇨🇳 台湾_121320006
       - 🇨🇳 台湾_121320007
@@ -378,7 +381,6 @@ proxy-groups:
       - 🇭🇰 香港_121320001
       - 🇭🇰 香港_121320008
       - 🇭🇰 香港_121320012
-      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 [www.v2nodes.com] ss-JP-1625...
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #1"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #2"
@@ -393,8 +395,10 @@ proxy-groups:
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #11"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #12"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #13"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #14"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4"
+      - 🇺🇸 美国 253
       - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 9
       - 🇺🇸 github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇺🇸 github.com/freefq - 美国CloudFlare节点 14
       - 🇨🇦 加拿大_121320003
@@ -416,11 +420,10 @@ proxy-groups:
       - 🇺🇸 美国_121320023
       - 🇺🇸 美国_121320024
       - 🇺🇸 美国_121320027
-      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #4"
-      - 🇳🇱 [www.v2nodes.com] ss-NL-1451...
-      - "[www.v2nodes.com] ss- #2"
+      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #6"
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 130
-      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 137
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 135
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 136
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 138
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 140
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 142
@@ -440,14 +443,16 @@ proxy-groups:
       - 🇮🇷 伊朗_121320006
       - 🇮🇷 伊朗_121320007
       - 🇮🇷 伊朗_121320008
+      - 🇷🇺 俄罗斯联邦_121320002
   - name: 🌎 北美地区
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4"
+      - 🇺🇸 美国 253
       - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 9
       - 🇺🇸 github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇺🇸 github.com/freefq - 美国CloudFlare节点 14
       - 🇨🇦 加拿大_121320003
@@ -475,8 +480,8 @@ proxy-groups:
     interval: 300
     tolerance: 100
     proxies:
+      - 🇰🇷 韩国 016
       - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 1
-      - 🇨🇳 台湾_121320001
       - 🇨🇳 台湾_121320002
       - 🇨🇳 台湾_121320006
       - 🇨🇳 台湾_121320007
@@ -504,7 +509,6 @@ proxy-groups:
       - 🇭🇰 香港_121320001
       - 🇭🇰 香港_121320008
       - 🇭🇰 香港_121320012
-      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 [www.v2nodes.com] ss-JP-1625...
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #1"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #2"
@@ -519,17 +523,18 @@ proxy-groups:
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #11"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #12"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #13"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #14"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4"
   - name: 🌍 其它地区
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #4"
-      - 🇳🇱 [www.v2nodes.com] ss-NL-1451...
-      - "[www.v2nodes.com] ss- #2"
+      - "🇬🇧 [www.v2nodes.com] ss-GB-1625... #6"
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 130
-      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 137
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 135
+      - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 136
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 138
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 140
       - 这些节点只能备用或者防止失联，虽然质量并不是很好，也请低调使用) 142
@@ -549,14 +554,16 @@ proxy-groups:
       - 🇮🇷 伊朗_121320006
       - 🇮🇷 伊朗_121320007
       - 🇮🇷 伊朗_121320008
+      - 🇷🇺 俄罗斯联邦_121320002
   - name: 美国
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4"
+      - 🇺🇸 美国 253
       - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - 🇺🇸 github.com/freefq - 美国CloudFlare公司CDN节点 9
       - 🇺🇸 github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇺🇸 github.com/freefq - 美国CloudFlare节点 14
       - 🇺🇸 美国_121320003
@@ -585,7 +592,6 @@ proxy-groups:
       - 🇭🇰 香港_121320001
       - 🇭🇰 香港_121320008
       - 🇭🇰 香港_121320012
-      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
   - name: 狮城
     type: url-test
     url: https://www.google.com/generate_204
@@ -633,13 +639,14 @@ proxy-groups:
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #11"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #12"
       - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #13"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #14"
+      - "🇯🇵 [www.v2nodes.com] ss-JP-1625... #15ss//YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25xUlMyZFljeDlPK2EyaXdOND0@23.175.145.17219999#🇺🇸 [www.v2nodes.com] ss-US-1626... #4"
   - name: 台湾
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - 🇨🇳 台湾_121320001
       - 🇨🇳 台湾_121320002
       - 🇨🇳 台湾_121320006
       - 🇨🇳 台湾_121320007
@@ -649,6 +656,7 @@ proxy-groups:
     interval: 300
     tolerance: 100
     proxies:
+      - 🇰🇷 韩国 016
       - 🇰🇷 韩国_121320001
 rules:
  - DOMAIN,asusrouter.com,DIRECT
