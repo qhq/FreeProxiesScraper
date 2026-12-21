@@ -5,8 +5,8 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
+  - {name: "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1", server: 38.207.142.92, port: 3443, type: ss, cipher: chacha20-ietf-poly1305, password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM}
   - {name: 🇯🇵 Relay_🇯🇵JP-🇯🇵JP_229, server: 45.66.134.176, port: 803, type: ss, cipher: chacha20-ietf-poly1305, password: G!yBwPWH3Vao}
-  - {name: 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240, server: 54.238.118.5, port: 34100, type: ss, cipher: aes-256-gcm, password: cVFVNW9RMVNxd0xtbUxaRG5EY1kwcGZRQmhJaXNPTEVnWUlTWHlxR2M5RDc3d09idExENWZBR3ZCZFl0TGE4Ng==}
   - {name: Pool_🇸🇬SG_596, server: 217.197.161.138, port: 800, type: ss, cipher: chacha20-ietf-poly1305, password: G!yBwPWH3Vao}
   - {name: Pool_🇸🇬SG_601, server: 217.197.161.136, port: 810, type: ss, cipher: chacha20-ietf-poly1305, password: G!yBwPWH3Vao}
   - {name: SG_604, server: 139.99.68.21, port: 6379, type: ss, cipher: aes-256-gcm, password: zDNVedRFPQexG9v}
@@ -49,9 +49,8 @@ proxies:
   - {name: 🇸🇬 新加坡_121320090, server: 143.42.66.9, port: 40637, type: vmess, uuid: 7e30d039-1751-4fbd-aa0a-918b03003515, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /chami}}
   - {name: 🇯🇵 日本_121320001, server: 103.35.190.65, port: 443, type: vmess, uuid: ed531ebe-4971-47f9-a881-636d0b101a45, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: 🇯🇵 日本_121320007, server: 64.176.39.31, port: 56262, type: vmess, uuid: 590f2744-e9d1-4f2c-a384-d35b736bca41, alterId: 0, cipher: auto, tls: false}
-  - {name: 🇯🇵 日本_121320009, server: kkyx.yydsii.com, port: 80, type: vmess, uuid: f32fb637-67eb-48be-9f29-4523c4720de7, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: yxtw.651568.xyz}}}
-  - {name: 🇺🇸 美国 449, server: 104.27.0.1, port: 443, type: vmess, uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: vmess.lbw666.dpdns.org}}}
-  - {name: 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2, server: 54.238.118.5, port: 34100, type: ss, cipher: aes-256-gcm, password: cVFVNW9RMVNxd0xtbUxaRG5EY1kwcGZRQmhJaXNPTEVnWUlTWHlxR2M5RDc3d09idExENWZBR3ZCZFl0TGE4Ng==}
+  - {name: US_613, server: 167.88.61.213, port: 8888, type: ss, cipher: aes-256-gcm, password: Y6R9pAtvxxzmGC}
+  - {name: US_614, server: 142.202.48.7, port: 3389, type: ss, cipher: aes-256-gcm, password: Y6R9pAtvxxzmGC}
   - {name: US_617, server: 167.88.61.14, port: 8000, type: ss, cipher: aes-256-gcm, password: KixLvKzwjekG00rm}
   - {name: US_618, server: 38.114.114.104, port: 7001, type: ss, cipher: aes-256-gcm, password: RexnBgU7EV5ADxG}
   - {name: US_629, server: 38.75.137.9, port: 3389, type: ss, cipher: aes-256-gcm, password: Y6R9pAtvxxzmGC}
@@ -73,11 +72,11 @@ proxies:
   - {name: US_778, server: 167.88.63.99, port: 8091, type: ss, cipher: aes-256-gcm, password: PCnnH6SQSnfoS27}
   - {name: US_827, server: 104.149.149.158, port: 50004, type: ss, cipher: aes-256-cfb, password: "!<str>"}
   - {name: US_849, server: 38.91.107.37, port: 5003, type: ss, cipher: aes-256-gcm, password: g5MeD6Ft3CWlJId}
-  - {name: "🇳🇱 US_872ss//Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.2038080#🇳🇱 [www.v2nodes.com] ss-NL-1452... #2", server: 37.120.219.218, port: 809, type: ss, cipher: chacha20-ietf-poly1305, password: G!yBwPWH3Vao}
-  - {name: "🇬🇧 [www.v2nodes.com] ss-GB-1615...", server: 142.202.51.22, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: "[www.v2nodes.com] ss-IT-1623...", server: 57.131.27.21, port: 8388, type: ss, cipher: aes-256-gcm, password: itzvpn@321}
-  - {name: "🇫🇷 [www.v2nodes.com] ss-FR-1615... #1", server: 172.99.189.142, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: LT_308, server: 213.183.53.221, port: 9019, type: ss, cipher: aes-256-cfb, password: GA9KzeEgvfxNrgmM}
+  - {name: US_872ss//YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ@213.183.53.2219019#LT_308, server: 37.120.219.218, port: 809, type: ss, cipher: chacha20-ietf-poly1305, password: G!yBwPWH3Vao}
+  - {name: LT_309, server: 213.183.53.202, port: 9032, type: ss, cipher: aes-256-cfb, password: UWZQeLRWnkqgkseq}
+  - {name: LT_310, server: 213.183.53.222, port: 9094, type: ss, cipher: aes-256-cfb, password: rpgbNnU9rDDU4aWZ}
+  - {name: LT_311, server: 46.183.185.15, port: 989, type: ss, cipher: aes-256-cfb, password: f8f7aCzcPKbsF8p3}
+  - {name: LT_312, server: 213.183.53.207, port: 9070, type: ss, cipher: aes-256-cfb, password: bf7v334KKDV3YDhH}
   - {name: LT_317, server: 213.183.53.198, port: 9014, type: ss, cipher: aes-256-cfb, password: KnJGad3FqTvjqbaX}
   - {name: NL_340, server: 213.183.59.218, port: 9070, type: ss, cipher: aes-256-cfb, password: bf7v334KKDV3YDhH}
   - {name: Pool_🇳🇱NL_341, server: 85.208.108.21, port: 8008, type: ss, cipher: aes-256-gcm, password: XKFKl2rULjIp74}
@@ -113,8 +112,8 @@ proxy-groups:
   - name: 🤘 手动选择
     type: select
     proxies:
+      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 Relay_🇯🇵JP-🇯🇵JP_229
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240
       - Pool_🇸🇬SG_596
       - Pool_🇸🇬SG_601
       - SG_604
@@ -157,9 +156,8 @@ proxy-groups:
       - 🇸🇬 新加坡_121320090
       - 🇯🇵 日本_121320001
       - 🇯🇵 日本_121320007
-      - 🇯🇵 日本_121320009
-      - 🇺🇸 美国 449
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2
+      - US_613
+      - US_614
       - US_617
       - US_618
       - US_629
@@ -181,11 +179,11 @@ proxy-groups:
       - US_778
       - US_827
       - US_849
-      - "🇳🇱 US_872ss//Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.2038080#🇳🇱 [www.v2nodes.com] ss-NL-1452... #2"
-      - 🇬🇧 [www.v2nodes.com] ss-GB-1615...
-      - "[www.v2nodes.com] ss-IT-1623..."
-      - "🇫🇷 [www.v2nodes.com] ss-FR-1615... #1"
-      - LT_308
+      - US_872ss//YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ@213.183.53.2219019#LT_308
+      - LT_309
+      - LT_310
+      - LT_311
+      - LT_312
       - LT_317
       - NL_340
       - Pool_🇳🇱NL_341
@@ -256,8 +254,8 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
+      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 Relay_🇯🇵JP-🇯🇵JP_229
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240
       - Pool_🇸🇬SG_596
       - Pool_🇸🇬SG_601
       - SG_604
@@ -300,9 +298,8 @@ proxy-groups:
       - 🇸🇬 新加坡_121320090
       - 🇯🇵 日本_121320001
       - 🇯🇵 日本_121320007
-      - 🇯🇵 日本_121320009
-      - 🇺🇸 美国 449
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2
+      - US_613
+      - US_614
       - US_617
       - US_618
       - US_629
@@ -324,11 +321,11 @@ proxy-groups:
       - US_778
       - US_827
       - US_849
-      - "🇳🇱 US_872ss//Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.2038080#🇳🇱 [www.v2nodes.com] ss-NL-1452... #2"
-      - 🇬🇧 [www.v2nodes.com] ss-GB-1615...
-      - "[www.v2nodes.com] ss-IT-1623..."
-      - "🇫🇷 [www.v2nodes.com] ss-FR-1615... #1"
-      - LT_308
+      - US_872ss//YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ@213.183.53.2219019#LT_308
+      - LT_309
+      - LT_310
+      - LT_311
+      - LT_312
       - LT_317
       - NL_340
       - Pool_🇳🇱NL_341
@@ -355,8 +352,8 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
+      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 Relay_🇯🇵JP-🇯🇵JP_229
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240
       - Pool_🇸🇬SG_596
       - Pool_🇸🇬SG_601
       - SG_604
@@ -399,9 +396,8 @@ proxy-groups:
       - 🇸🇬 新加坡_121320090
       - 🇯🇵 日本_121320001
       - 🇯🇵 日本_121320007
-      - 🇯🇵 日本_121320009
-      - 🇺🇸 美国 449
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2
+      - US_613
+      - US_614
       - US_617
       - US_618
       - US_629
@@ -423,11 +419,11 @@ proxy-groups:
       - US_778
       - US_827
       - US_849
-      - "🇳🇱 US_872ss//Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.2038080#🇳🇱 [www.v2nodes.com] ss-NL-1452... #2"
-      - 🇬🇧 [www.v2nodes.com] ss-GB-1615...
-      - "[www.v2nodes.com] ss-IT-1623..."
-      - "🇫🇷 [www.v2nodes.com] ss-FR-1615... #1"
-      - LT_308
+      - US_872ss//YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ@213.183.53.2219019#LT_308
+      - LT_309
+      - LT_310
+      - LT_311
+      - LT_312
       - LT_317
       - NL_340
       - Pool_🇳🇱NL_341
@@ -454,9 +450,8 @@ proxy-groups:
     interval: 300
     tolerance: 100
     proxies:
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240
-      - 🇺🇸 美国 449
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2
+      - US_613
+      - US_614
       - US_617
       - US_618
       - US_629
@@ -478,15 +473,15 @@ proxy-groups:
       - US_778
       - US_827
       - US_849
-      - "🇳🇱 US_872ss//Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.2038080#🇳🇱 [www.v2nodes.com] ss-NL-1452... #2"
+      - US_872ss//YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ@213.183.53.2219019#LT_308
   - name: 🌏 东亚地区
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
+      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - 🇯🇵 Relay_🇯🇵JP-🇯🇵JP_229
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240
       - Pool_🇸🇬SG_596
       - Pool_🇸🇬SG_601
       - SG_604
@@ -529,18 +524,16 @@ proxy-groups:
       - 🇸🇬 新加坡_121320090
       - 🇯🇵 日本_121320001
       - 🇯🇵 日本_121320007
-      - 🇯🇵 日本_121320009
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2
   - name: 🌍 其它地区
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
-      - 🇬🇧 [www.v2nodes.com] ss-GB-1615...
-      - "[www.v2nodes.com] ss-IT-1623..."
-      - "🇫🇷 [www.v2nodes.com] ss-FR-1615... #1"
-      - LT_308
+      - LT_309
+      - LT_310
+      - LT_311
+      - LT_312
       - LT_317
       - NL_340
       - Pool_🇳🇱NL_341
@@ -567,9 +560,8 @@ proxy-groups:
     interval: 300
     tolerance: 100
     proxies:
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240
-      - 🇺🇸 美国 449
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2
+      - US_613
+      - US_614
       - US_617
       - US_618
       - US_629
@@ -591,13 +583,14 @@ proxy-groups:
       - US_778
       - US_827
       - US_849
-      - "🇳🇱 US_872ss//Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.2038080#🇳🇱 [www.v2nodes.com] ss-NL-1452... #2"
+      - US_872ss//YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ@213.183.53.2219019#LT_308
   - name: 香港
     type: url-test
     url: https://www.google.com/generate_204
     interval: 300
     tolerance: 100
     proxies:
+      - "🇭🇰 [www.v2nodes.com] ss-HK-1625... #1"
       - HK_270
       - HK_271
   - name: 狮城
@@ -633,7 +626,6 @@ proxy-groups:
     tolerance: 100
     proxies:
       - 🇯🇵 Relay_🇯🇵JP-🇯🇵JP_229
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240
       - JP_285 |26.85Mb
       - JP_286 |60.18Mb
       - JP_287 |120.90Mb
@@ -644,8 +636,6 @@ proxy-groups:
       - 🇯🇵 github.com/freefq - 日本东京Linode数据中心 1
       - 🇯🇵 日本_121320001
       - 🇯🇵 日本_121320007
-      - 🇯🇵 日本_121320009
-      - 🇯🇵 Relay_🇯🇵JP-🇺🇸US_240 2
   - name: 台湾
     type: url-test
     url: https://www.google.com/generate_204
